@@ -93,7 +93,7 @@
     .proof-title{font-size:1.45rem;font-weight:800;margin:10px 0 20px}
     .proof-flow{display:grid;gap:10px}
     .flow-item{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--border);border-radius:12px;background:rgba(8,17,31,.45)}
-    .flow-number{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(56,189,248,.12);color:var(--accent);font-weight:800;font-size:.78rem}
+    .flow-number{width:30px;height:30px;border-radius:99px;display:grid;place-items:center;background:rgba(56,189,248,.12);color:var(--accent);font-weight:800;font-size:.78rem}
     .flow-item strong{font-size:.82rem}
     .flow-item small{display:block;color:var(--muted);font-size:.7rem}
 
@@ -103,8 +103,7 @@
     }
     .logic-strip b{color:var(--text)}
     .logic-strip i{color:var(--accent);font-style:normal}
-
-    /* ABOUT */
+        /* ABOUT */
     .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
     .about-main,.about-side{border:1px solid var(--border);background:var(--surface);border-radius:var(--radius);padding:30px}
     .about-main h3{font-size:1.5rem;margin-bottom:14px}
@@ -130,6 +129,8 @@
       border-radius:20px;transition:.25s
     }
     .project:hover{border-color:#3d5a7c;transform:translateY(-2px)}
+    .project:nth-child(odd){grid-template-columns:1.25fr 1fr}
+    .project:nth-child(odd) .project-visual{order:2}
     .project:nth-child(even){grid-template-columns:1.25fr 1fr}
     .project:nth-child(even) .project-visual{order:2}
     .project-info{display:flex;flex-direction:column;justify-content:center}
@@ -161,90 +162,22 @@
     .mockup-body p{font-size:.73rem;color:var(--muted);margin-bottom:14px}
     .mock-line{height:9px;background:#1d2d44;border-radius:5px;margin:8px 0}
     .mock-line.short{width:65%}
-    .choice{padding:10px;border:1px solid #2d405a;border-radius:9px;margin-top:8px;font-size:.68rem;color:#cbd5e1}
+    .choice{padding:10px;border:1px solid #2d405a;border-radius:99px;margin-top:8px;font-size:.68rem;color:#cbd5e1}
     .choice.active{border-color:rgba(56,189,248,.6);background:rgba(56,189,248,.08);color:var(--accent-2)}
     .project-footer{display:flex;gap:10px;flex-wrap:wrap}
 
     /* COMPETENCIES */
-        <section id="competencias" class="section">
-    <div class="container">
-      <div class="section-heading">
-        <div class="eyebrow">Competências</div>
-        <h2>O que eu entrego além da <span class="accent">tela.</span></h2>
-        <p>Competências organizadas para deixar claro ao recrutador onde está minha contribuição no ciclo de uma solução educacional.</p>
-      </div>
-
-      <div class="competencies">
-        <article class="competency"><h3>Design Instrucional</h3><ul><li>Análise de necessidades</li><li>Objetivos instrucionais mensuráveis</li><li>Arquitetura de aprendizagem</li><li>Estratégias e cenários</li><li>Avaliação da aprendizagem</li><li>Roteiros e materiais educacionais</li></ul></article>
-        <article class="competency"><h3>Educação Corporativa & T&D</h3><ul><li>Estruturação de treinamentos</li><li>Desenvolvimento de competências</li><li>Aprendizagem aplicada ao trabalho</li><li>Andragogia</li><li>Desenvolvimento contínuo</li></ul></article>
-        <article class="competency"><h3>Digital & Ferramentas</h3><ul><li>Articulate 360 (Storyline e Rise)</li><li>LMS (Moodle, Canvas)</li><li>Prototipação e Design (Figma, Canva)</li><li>Animação e Vídeo (Vyond, Camtasia)</li><li>HTML5, CSS3, JavaScript e IA</li></ul></article>
-        <article class="competency"><h3>Base complementar</h3><ul><li>Pedagogia</li><li>RH e desenvolvimento de pessoas</li><li>Comunicação organizacional</li><li>Planejamento e organização</li><li>Excel e controle de dados</li></ul></article>
-      </div>
-    </div>
-  </section>
-    
-    
-    
-      <div class="competencies">
-        <article class="competency">
-          <h3>Design Instrucional</h3>
-          <ul>
-            <li>Análise de necessidades</li>
-            <li>Objetivos instrucionais mensuráveis</li>
-            <li>Arquitetura de aprendizagem</li>
-            <li>Estratégias e cenários</li>
-            <li>Avaliação da aprendizagem</li>
-            <li>Roteiros e materiais educacionais</li>
-          </ul>
-        </article>
-
-        <article class="competency">
-          <h3>Educação Corporativa & T&D</h3>
-          <ul>
-            <li>Estruturação de treinamentos</li>
-            <li>Desenvolvimento de competências</li>
-            <li>Aprendizagem aplicada ao trabalho</li>
-            <li>Andragogia</li>
-            <li>Desenvolvimento contínuo</li>
-          </ul>
-        </article>
-
-        <article class="competency">
-          <h3>Ferramentas & Tecnologias de DI</h3>
-          <ul>
-            <li>Articulate 360 (Storyline e Rise 360)</li>
-            <li>Plataformas LMS (Moodle, Canvas)</li>
-            <li>Design e Prototipação (Figma, Canva)</li>
-            <li>Vídeo e Animação (Vyond, Camtasia)</li>
-            <li>HTML5, CSS3 e JavaScript aplicados</li>
-            <li>Inteligência Artificial aplicada ao DI</li>
-            <li>UI/UX aplicado à aprendizagem</li>
-            <li>Performance support e ferramentas digitais</li>
-          </ul>
-        </article>
-
-        <article class="competency">
-          <h3>Base complementar</h3>
-          <ul>
-            <li>Pedagogia</li>
-            <li>RH e desenvolvimento de pessoas</li>
-            <li>Comunicação organizacional</li>
-            <li>Planejamento e organização</li>
-            <li>Excel e controle de dados</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-                   
-    
-    
+    .competencies{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .competency{padding:25px;border:1px solid var(--border);background:var(--surface);border-radius:16px}
+    .competency h3{font-size:1.15rem;margin-bottom:15px;color:var(--accent)}
+    .competency ul{list-style:none;padding:0;display:grid;gap:8px}
+    .competency li{font-size:.88rem;color:var(--muted);display:flex;align-items:center;gap:8px}
+    .competency li::before{content:"•";color:var(--accent);font-weight:bold}
 
     /* CONTACT */
     .contact{border:1px solid var(--border);border-radius:24px;padding:45px;background:linear-gradient(135deg,rgba(56,189,248,.09),rgba(16,28,45,.8))}
     .contact h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;max-width:650px;line-height:1.1}
     .contact p{color:var(--muted);max-width:650px;margin:14px 0 25px}
-    .contact-email{color:var(--accent);font-weight:700;text-decoration:none}
 
     footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:.75rem}
     .footer-inner{display:flex;justify-content:space-between;gap:15px;align-items:center}
@@ -379,8 +312,7 @@
       </div>
     </div>
   </section>
-
-  <section id="processo" class="section">
+    <section id="processo" class="section">
     <div class="container">
       <div class="section-heading">
         <div class="eyebrow">Processo de Design Instrucional</div>
@@ -510,23 +442,64 @@
       </div>
 
       <div class="competencies">
-        <article class="competency"><h3>Design Instrucional</h3><ul><li>Análise de necessidades</li><li>Objetivos instrucionais mensuráveis</li><li>Arquitetura de aprendizagem</li><li>Estratégias e cenários</li><li>Avaliação da aprendizagem</li><li>Roteiros e materiais educacionais</li></ul></article>
-        <article class="competency"><h3>Educação Corporativa & T&D</h3><ul><li>Estruturação de treinamentos</li><li>Desenvolvimento de competências</li><li>Aprendizagem aplicada ao trabalho</li><li>Andragogia</li><li>Desenvolvimento contínuo</li></ul></article>
-        <article class="competency"><h3>Digital & Experiência</h3><ul><li>HTML5, CSS3 e JavaScript</li><li>Experiências interativas</li><li>Prototipação educacional</li><li>UI/UX aplicado à aprendizagem</li><li>Performance support e ferramentas digitais</li></ul></article>
-        <article class="competency"><h3>Base complementar</h3><ul><li>Pedagogia</li><li>RH e desenvolvimento de pessoas</li><li>Comunicação organizacional</li><li>Planejamento e organização</li><li>Excel e controle de dados</li></ul></article>
+        <article class="competency">
+          <h3>Design Instrucional</h3>
+          <ul>
+            <li>Análise de necessidades</li>
+            <li>Objetivos instrucionais mensuráveis</li>
+            <li>Arquitetura de aprendizagem</li>
+            <li>Estratégias e cenários</li>
+            <li>Avaliação da aprendizagem</li>
+            <li>Roteiros e materiais educacionais</li>
+          </ul>
+        </article>
+
+        <article class="competency">
+          <h3>Educação Corporativa & T&D</h3>
+          <ul>
+            <li>Estruturação de treinamentos</li>
+            <li>Desenvolvimento de competências</li>
+            <li>Aprendizagem aplicada ao trabalho</li>
+            <li>Andragogia</li>
+            <li>Desenvolvimento contínuo</li>
+          </ul>
+        </article>
+
+        <article class="competency">
+          <h3>Ferramentas & Tecnologias de DI</h3>
+          <ul>
+            <li>Articulate 360 (Storyline e Rise 360)</li>
+            <li>Plataformas LMS (Moodle, Canvas)</li>
+            <li>Design e Prototipação (Figma, Canva)</li>
+            <li>Vídeo e Animação (Vyond, Camtasia)</li>
+            <li>HTML5, CSS3 e JavaScript aplicados</li>
+            <li>Inteligência Artificial aplicada ao DI</li>
+            <li>UI/UX aplicado à aprendizagem</li>
+            <li>Performance support e ferramentas digitais</li>
+          </ul>
+        </article>
+
+        <article class="competency">
+          <h3>Base complementar</h3>
+          <ul>
+            <li>Pedagogia</li>
+            <li>RH e desenvolvimento de pessoas</li>
+            <li>Comunicação organizacional</li>
+            <li>Planejamento e organização</li>
+            <li>Excel e controle de dados</li>
+          </ul>
+        </article>
       </div>
     </div>
-  </section>
-
-  <section id="contato" class="section">
+            </section>
+    <section id="contato" class="section">
     <div class="container">
       <div class="contact">
         <div class="eyebrow">Contato</div>
         <h2>Vamos conversar sobre uma solução de aprendizagem?</h2>
         <p>Estou aberta a oportunidades em Design Instrucional, Educação Corporativa, T&D e desenvolvimento de experiências digitais de aprendizagem.</p>
-        <a class="contact-email" href="mailto:larissarayane1919@gmail.com"</a>
         <div class="actions" style="margin-top:24px">
-          <a class="btn btn-primary" href="mailto:larissarayane1919@gmail.com">Entrar em contato <i data-lucide="mail"></i></
+          <a class="btn btn-primary" href="mailto:larissarayane1919@gmail.com">Entrar em contato <i data-lucide="mail"></i></a>
         </div>
       </div>
     </div>
@@ -549,10 +522,6 @@
   </div>
 </div>
 
-
-
-
-
 <div class="modal" id="modal-b2b" role="dialog" aria-modal="true" aria-labelledby="title-b2b">
   <div class="modal-content">
     <div class="modal-header"><div><span class="badge green">Destaque · Case completo</span><h2 id="title-b2b">Atendimento B2B & Gestão de Contas</h2></div><button class="close" onclick="closeModal('b2b')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
@@ -568,10 +537,6 @@
   </div>
 </div>
 
-
-
-
-  
 <div class="modal" id="modal-comunicacao" role="dialog" aria-modal="true" aria-labelledby="title-comunicacao">
   <div class="modal-content">
     <div class="modal-header"><div><span class="badge">Projeto autoral</span><h2 id="title-comunicacao">Comunicação Assertiva & Feedback no Trabalho Remoto</h2></div><button class="close" onclick="closeModal('comunicacao')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
@@ -587,10 +552,6 @@
   </div>
 </div>
 
-
-
-
-  
 <div class="modal" id="modal-epi" role="dialog" aria-modal="true" aria-labelledby="title-epi">
   <div class="modal-content">
     <div class="modal-header"><div><span class="badge green">Performance support</span><h2 id="title-epi">Ferramenta Automática de Seleção de EPI</h2></div><button class="close" onclick="closeModal('epi')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
@@ -609,7 +570,7 @@
 <footer>
   <div class="container footer-inner">
     <span>© 2026 Larissa Raiane da Silva · Portfólio de Design Instrucional</span>
-    <div class="footer-links"><a </a><a href="mailto:larissarayane1919@gmail.com">E-mail</a></div>
+    <div class="footer-links"><a href="mailto:larissarayane1919@gmail.com">E-mail</a></div>
   </div>
 </footer>
 
@@ -652,4 +613,6 @@
   });
 </script>
 </body>
-</html>
+  </html>
+  
+  
