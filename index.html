@@ -207,6 +207,27 @@
     .success-box{border:1px solid rgba(52,211,153,.25);background:rgba(52,211,153,.06);padding:17px;border-radius:12px;color:#c8f9e5;font-size:.8rem;margin-top:14px}
     .modal-actions{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
 
+    /* VISUAL DE CADA PROJETO */
+    .project{border-left:3px solid var(--pc,var(--border))}
+    .modal-content{border-top:3px solid var(--pc,var(--border))}
+    .project-visual{min-height:300px;border-color:color-mix(in srgb,var(--pc,#38bdf8) 35%,var(--border));background:linear-gradient(135deg,color-mix(in srgb,var(--pc,#38bdf8) 16%,transparent),transparent 55%),#0b1627}
+    .pv{width:min(100%,300px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+    .pv-icon{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;color:var(--pc);background:color-mix(in srgb,var(--pc) 16%,#0d192a);border:1px solid color-mix(in srgb,var(--pc) 55%,transparent)}
+    .pv-icon svg{width:38px;height:38px}
+    .pv-num{margin-top:6px;font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pc)}
+    .pv-title{font-size:1.7rem;line-height:1.1;letter-spacing:-.03em}
+    .pv-sub{font-size:.8rem;color:var(--muted)}
+    .pv-art{width:100%;margin-top:14px;display:grid;gap:8px}
+    .opt{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid #2d405a;border-radius:99px;font-size:.72rem;font-weight:700;color:#8fa1b8}
+    .opt.on{border-color:var(--pc);color:var(--pc);background:color-mix(in srgb,var(--pc) 10%,transparent)}
+    .segs{display:flex;gap:6px}.segs span{flex:1;height:10px;border-radius:5px;background:#1d2d44}.segs span.on{background:var(--pc)}
+    .bub{height:26px;width:70%;border-radius:14px 14px 14px 4px;background:#1d2d44}
+    .bub.r{width:55%;margin-left:auto;border-radius:14px 14px 4px 14px;background:color-mix(in srgb,var(--pc) 70%,#0b1627)}
+    .chk{display:flex;align-items:center;gap:10px}
+    .chk b{width:18px;height:18px;border-radius:5px;border:2px solid var(--pc);flex:none}
+    .chk b.on{background:var(--pc)}
+    .chk span{height:9px;flex:1;border-radius:5px;background:#1d2d44}
+    .lvl{height:10px;border-radius:5px;background:#1d2d44;overflow:hidden}.lvl span{display:block;height:100%;background:var(--pc);border-radius:5px}
     section[id]{scroll-margin-top:84px}
     :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
     .skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:#03111c;padding:8px 14px;border-radius:8px;z-index:200;font-weight:700}
@@ -357,7 +378,7 @@
         <article class="process-card"><span class="num">03</span><h3>Objetivos instrucionais</h3><p>Comportamentos observáveis e critérios de sucesso.</p></article>
         <article class="process-card"><span class="num">04</span><h3>Estratégia &amp; arquitetura</h3><p>Escolha de formato, prática, cenários, conteúdo e jornada.</p></article>
         <article class="process-card"><span class="num">05</span><h3>Desenvolvimento</h3><p>Roteiro, protótipo, interface e implementação da experiência.</p></article>
-        <article class="process-card"><span class="num">06</span><h3>Avaliação &amp; iteração</h3><p>Verificação da aprendizagem e identificação de oportunidades de melhoria.</p></article>
+        <article class="process-card"><span class="num">06</span><h3>Avaliação & iteração</h3><p>Verificação da aprendizagem e identificação de oportunidades de melhoria.</p></article>
       </div>
     </div>
   </section>
@@ -372,10 +393,10 @@
 
       <div class="project-list">
 
-        <article class="project">
+        <article class="project" style="--pc:#818cf8">
           <div class="project-info">
             <div class="project-kicker"><span class="badge">Projeto conceitual</span><span class="badge green">Compliance</span></div>
-            <h3>LGPD &amp; Cibersegurança Corporativa</h3>
+            <h3>LGPD & Cibersegurança Corporativa</h3>
             <p class="project-desc">Trilha baseada em dilemas para transformar regras de proteção de dados em decisões práticas do cotidiano.</p>
             <div class="tags"><span class="tag">Simulação de riscos</span><span class="tag">Tomada de decisão</span><span class="tag">Feedback imediato</span></div>
             <div class="project-meta">
@@ -387,17 +408,14 @@
             <div class="project-footer"><button type="button" class="btn btn-primary" onclick="openModal('lgpd')">Ver case completo <i data-lucide="arrow-up-right"></i></button><a class="btn btn-secondary" href="https://larissasilvah.github.io/TreinamentoCapacita-o-em-Prote-o-de-Dados-LGPD-l-Ciberseguran-a/" target="_blank" rel="noopener">Abrir experiência <i data-lucide="external-link"></i></a></div>
           </div>
           <div class="project-visual">
-            <div class="mockup">
-              <div class="mockup-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
-              <div class="mockup-body"><span class="mockup-label">Dilema 03 · Proteção de dados</span><h4>O que você faria?</h4><p>Um colaborador solicita o compartilhamento de uma informação sensível fora do fluxo definido.</p><div class="choice active">A. Verificar a legitimidade antes de compartilhar</div><div class="choice">B. Enviar imediatamente para não atrasar a demanda</div><div class="choice">C. Compartilhar em canal pessoal</div></div>
-            </div>
+            <div class="pv"><div class="pv-icon"><i data-lucide="shield-check"></i></div><span class="pv-num">Projeto 01</span><strong class="pv-title">LGPD</strong><span class="pv-sub">Dilemas de proteção de dados</span><div class="pv-art"><div class="opt on">A <span style="font-weight:500">✓</span></div><div class="opt">B</div><div class="opt">C</div></div></div>
           </div>
         </article>
 
-        <article class="project">
+        <article class="project" style="--pc:#fb923c">
           <div class="project-info">
             <div class="project-kicker"><span class="badge green">Case completo</span><span class="badge">Destaque</span></div>
-            <h3>Atendimento B2B &amp; Gestão de Contas</h3>
+            <h3>Atendimento B2B & Gestão de Contas</h3>
             <p class="project-desc">Experiência imersiva para desenvolver comunicação consultiva, gestão de crises e tomada de decisão com clientes B2B.</p>
             <div class="tags"><span class="tag">Comunicação consultiva</span><span class="tag">Gestão de crises</span><span class="tag">Prática deliberada</span></div>
             <div class="project-meta">
@@ -409,17 +427,14 @@
             <div class="project-footer"><button type="button" class="btn btn-primary" onclick="openModal('b2b')">Ver case completo <i data-lucide="arrow-up-right"></i></button><a class="btn btn-secondary" href="https://larissasilvah.github.io/atendimento-ao-cliente./" target="_blank" rel="noopener">Abrir experiência <i data-lucide="external-link"></i></a></div>
           </div>
           <div class="project-visual">
-            <div class="mockup">
-              <div class="mockup-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
-              <div class="mockup-body"><span class="mockup-label">Simulador · Cliente B2B</span><h4>Uma crise começou.</h4><p>Escolha a resposta mais adequada e observe o impacto da decisão.</p><div class="choice active">Responder, investigar e propor próximo passo</div><div class="choice">Transferir a responsabilidade</div><div class="choice">Ignorar até o cliente insistir</div></div>
-            </div>
+            <div class="pv"><div class="pv-icon"><i data-lucide="headset"></i></div><span class="pv-num">Projeto 02</span><strong class="pv-title">Atendimento B2B</strong><span class="pv-sub">Simulador de crises com clientes</span><div class="pv-art"><div class="segs"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div><div class="pv-sub">6 módulos</div></div></div>
           </div>
         </article>
 
-        <article class="project">
+        <article class="project" style="--pc:#f472b6">
           <div class="project-info">
             <div class="project-kicker"><span class="badge">Projeto autoral</span><span class="badge green">Comportamental</span></div>
-            <h3>Comunicação Assertiva &amp; Feedback no Trabalho Remoto</h3>
+            <h3>Comunicação Assertiva & Feedback no Trabalho Remoto</h3>
             <p class="project-desc">Trilha de aprendizagem baseada em diálogos, decisões e prática de feedback construtivo em ambientes remotos.</p>
             <div class="tags"><span class="tag">Feedback</span><span class="tag">Cenários práticos</span><span class="tag">Comunicação</span></div>
             <div class="project-meta">
@@ -431,14 +446,11 @@
             <div class="project-footer"><button type="button" class="btn btn-primary" onclick="openModal('comunicacao')">Ver case completo <i data-lucide="arrow-up-right"></i></button><a class="btn btn-secondary" href="https://www.canva.com/design/DAHP9NrY4D0/Cax6j82-uK7V2QenqjyNSQ/view?utm_content=DAHP9NrY4D0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hc4e19bf927" target="_blank" rel="noopener">Abrir material <i data-lucide="external-link"></i></a></div>
           </div>
           <div class="project-visual">
-            <div class="mockup">
-              <div class="mockup-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
-              <div class="mockup-body"><span class="mockup-label">Diálogo · Feedback</span><h4>Como você responderia?</h4><p>Uma conversa difícil acontece em uma reunião virtual. Escolha a abordagem mais assertiva.</p><div class="choice active">Descrever o comportamento e combinar o próximo passo</div><div class="choice">Generalizar o problema</div><div class="choice">Evitar a conversa</div></div>
-            </div>
+            <div class="pv"><div class="pv-icon"><i data-lucide="messages-square"></i></div><span class="pv-num">Projeto 03</span><strong class="pv-title">Feedback Remoto</strong><span class="pv-sub">Diálogos e cartas de decisão</span><div class="pv-art"><div class="bub"></div><div class="bub r"></div><div class="bub" style="width:50%"></div></div></div>
           </div>
         </article>
 
-        <article class="project">
+        <article class="project" style="--pc:#facc15">
           <div class="project-info">
             <div class="project-kicker"><span class="badge">Performance support</span><span class="badge green">Ferramenta digital</span></div>
             <h3>Ferramenta Automática de Seleção de EPI</h3>
@@ -453,14 +465,12 @@
             <div class="project-footer"><button type="button" class="btn btn-primary" onclick="openModal('epi')">Ver case completo <i data-lucide="arrow-up-right"></i></button><a class="btn btn-secondary" href="https://larissasilvah.github.io/Treinamento/" target="_blank" rel="noopener">Abrir ferramenta <i data-lucide="external-link"></i></a></div>
           </div>
           <div class="project-visual">
-            <div class="mockup">
-              <div class="mockup-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
-              <div class="mockup-body"><span class="mockup-label">Assistente de seleção</span><h4>Qual é o risco?</h4><p>Informe a atividade para receber orientação sobre a proteção necessária.</p><div class="choice active">Risco de impacto e projeção</div><div class="choice">Risco ergonômico</div><div class="choice">Risco administrativo</div></div>
-            </div>
+            <div class="pv"><div class="pv-icon"><i data-lucide="hard-hat"></i></div><span class="pv-num">Projeto 04</span><strong class="pv-title">Seleção de EPI</strong><span class="pv-sub">Job aid de decisão guiada</span><div class="pv-art"><div class="chk"><b class="on"></b><span></span></div><div class="chk"><b class="on"></b><span></span></div><div class="chk"><b></b><span></span></div></div></div>
           </div>
         </article>
 
-        <article class="project">
+      
+        <article class="project" style="--pc:#2dd4bf">
           <div class="project-info">
             <div class="project-kicker"><span class="badge green">Curso em LMS</span><span class="badge">Moodle</span></div>
             <h3>Recrutamento por Competências</h3>
@@ -475,10 +485,7 @@
             <div class="project-footer"><button type="button" class="btn btn-primary" onclick="openModal('recrutamento')">Ver case completo <i data-lucide="arrow-up-right"></i></button><a class="btn btn-secondary" href="https://recrutamento-por-competencias.moodlecloud.com/course/view.php?id=9" target="_blank" rel="noopener">Abrir curso <i data-lucide="external-link"></i></a></div>
           </div>
           <div class="project-visual">
-            <div class="mockup">
-              <div class="mockup-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
-              <div class="mockup-body"><span class="mockup-label">Moodle · Seleção por competências</span><h4>Qual pergunta revela a competência?</h4><p>Escolha a pergunta de entrevista que gera evidência de comportamento real.</p><div class="choice active">Conte uma situação em que você liderou um conflito.</div><div class="choice">Você é bom em liderança?</div><div class="choice">Onde você se vê em 5 anos?</div></div>
-            </div>
+            <div class="pv"><div class="pv-icon"><i data-lucide="users"></i></div><span class="pv-num">Projeto 05</span><strong class="pv-title">Recrutamento por Competências</strong><span class="pv-sub">Curso online no Moodle</span><div class="pv-art"><div class="lvl"><span style="width:90%"></span></div><div class="lvl"><span style="width:65%"></span></div><div class="lvl"><span style="width:80%"></span></div></div></div>
           </div>
         </article>
 
@@ -508,7 +515,7 @@
         </article>
 
         <article class="competency">
-          <h3>Educação Corporativa &amp; T&amp;D</h3>
+          <h3>Educação Corporativa & T&D</h3>
           <ul>
             <li>Estruturação de treinamentos</li>
             <li>Desenvolvimento de competências</li>
@@ -519,7 +526,7 @@
         </article>
 
         <article class="competency">
-          <h3>Ferramentas &amp; Tecnologias de DI</h3>
+          <h3>Ferramentas & Tecnologias de DI</h3>
           <ul>
             <li>Articulate 360 (Storyline e Rise 360)</li>
             <li>Plataformas LMS (Moodle, Canvas)</li>
@@ -551,19 +558,18 @@
       <div class="contact">
         <div class="eyebrow">Contato</div>
         <h2>Vamos conversar sobre uma solução de aprendizagem?</h2>
-        <p>Estou aberta a oportunidades em Design Instrucional, Educação Corporativa, T&amp;D e desenvolvimento de experiências digitais de aprendizagem.</p>
+        <p>Estou aberta a oportunidades em Design Instrucional, Educação Corporativa, T&D e desenvolvimento de experiências digitais de aprendizagem.</p>
         <div class="actions" style="margin-top:24px">
           <a class="btn btn-primary" href="mailto:larissarayane1919@gmail.com">Entrar em contato <i data-lucide="mail"></i></a>
         </div>
       </div>
     </div>
   </section>
-</main>
-
-<!-- MODAIS -->
+        </main>
+        <!-- MODAIS -->
 <div class="modal" id="modal-lgpd" role="dialog" aria-modal="true" aria-labelledby="title-lgpd">
-  <div class="modal-content">
-    <div class="modal-header"><div><span class="badge">Projeto conceitual · Estudo de caso</span><h2 id="title-lgpd">LGPD &amp; Cibersegurança Corporativa</h2></div><button type="button" class="close" onclick="closeModal('lgpd')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
+  <div class="modal-content" style="--pc:#818cf8">
+    <div class="modal-header"><div><span class="badge">Projeto conceitual · Estudo de caso</span><h2 id="title-lgpd">LGPD & Cibersegurança Corporativa</h2></div><button type="button" class="close" onclick="closeModal('lgpd')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
     <div class="modal-body">
       <p class="modal-intro">Solução de treinamento interativo de compliance baseada em dilemas e tomada de decisão.</p>
       <div class="spec-grid"><div class="spec"><small>Público</small><strong>Colaboradores corporativos</strong></div><div class="spec"><small>Formato</small><strong>Trilha digital</strong></div><div class="spec"><small>Estratégia</small><strong>Simulações + feedback</strong></div><div class="spec"><small>Tecnologia</small><strong>HTML · CSS · JS</strong></div></div>
@@ -581,8 +587,8 @@
 </div>
 
 <div class="modal" id="modal-b2b" role="dialog" aria-modal="true" aria-labelledby="title-b2b">
-  <div class="modal-content">
-    <div class="modal-header"><div><span class="badge green">Destaque · Case completo</span><h2 id="title-b2b">Atendimento B2B &amp; Gestão de Contas</h2></div><button type="button" class="close" onclick="closeModal('b2b')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
+  <div class="modal-content" style="--pc:#fb923c">
+    <div class="modal-header"><div><span class="badge green">Destaque · Case completo</span><h2 id="title-b2b">Atendimento B2B & Gestão de Contas</h2></div><button type="button" class="close" onclick="closeModal('b2b')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
     <div class="modal-body">
       <p class="modal-intro">Treinamento imersivo para atendimento, Customer Success e vendas B2B, estruturado em módulos e situações-problema.</p>
       <div class="spec-grid"><div class="spec"><small>Público</small><strong>Atendimento · CS · Vendas B2B</strong></div><div class="spec"><small>Formato</small><strong>Web interativo</strong></div><div class="spec"><small>Arquitetura</small><strong>6 módulos</strong></div><div class="spec"><small>Tecnologia</small><strong>HTML · CSS · JS</strong></div></div>
@@ -600,8 +606,8 @@
 </div>
 
 <div class="modal" id="modal-comunicacao" role="dialog" aria-modal="true" aria-labelledby="title-comunicacao">
-  <div class="modal-content">
-    <div class="modal-header"><div><span class="badge">Projeto autoral</span><h2 id="title-comunicacao">Comunicação Assertiva &amp; Feedback no Trabalho Remoto</h2></div><button type="button" class="close" onclick="closeModal('comunicacao')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
+  <div class="modal-content" style="--pc:#f472b6">
+    <div class="modal-header"><div><span class="badge">Projeto autoral</span><h2 id="title-comunicacao">Comunicação Assertiva & Feedback no Trabalho Remoto</h2></div><button type="button" class="close" onclick="closeModal('comunicacao')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
     <div class="modal-body">
       <p class="modal-intro">Trilha comportamental baseada em diálogos, decisões e prática de feedback construtivo para contextos remotos.</p>
       <div class="spec-grid"><div class="spec"><small>Público</small><strong>Líderes e colaboradores</strong></div><div class="spec"><small>Formato</small><strong>Trilha interativa</strong></div><div class="spec"><small>Estratégia</small><strong>Diálogos + decisões</strong></div><div class="spec"><small>Tecnologia</small><strong>Digital / Canva</strong></div></div>
@@ -619,7 +625,7 @@
 </div>
 
 <div class="modal" id="modal-epi" role="dialog" aria-modal="true" aria-labelledby="title-epi">
-  <div class="modal-content">
+  <div class="modal-content" style="--pc:#facc15">
     <div class="modal-header"><div><span class="badge green">Performance support</span><h2 id="title-epi">Ferramenta Automática de Seleção de EPI</h2></div><button type="button" class="close" onclick="closeModal('epi')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
     <div class="modal-body">
       <p class="modal-intro">Ferramenta digital de apoio à decisão para orientar a seleção de EPI conforme o risco e a atividade.</p>
@@ -638,7 +644,7 @@
 </div>
 
 <div class="modal" id="modal-recrutamento" role="dialog" aria-modal="true" aria-labelledby="title-recrutamento">
-  <div class="modal-content">
+  <div class="modal-content" style="--pc:#2dd4bf">
     <div class="modal-header"><div><span class="badge green">Curso em LMS · Moodle</span><h2 id="title-recrutamento">Recrutamento por Competências</h2></div><button type="button" class="close" onclick="closeModal('recrutamento')" aria-label="Fechar"><i data-lucide="x"></i></button></div>
     <div class="modal-body">
       <p class="modal-intro">Curso online no Moodle para estruturar processos seletivos a partir de competências, do alinhamento com o gestor até o feedback ao candidato.</p>
@@ -649,6 +655,7 @@
         <div class="case-cols"><div class="case-box"><h4>O problema</h4><p>Processos seletivos guiados por intuição e currículo geram contratações pouco previsíveis, avaliações diferentes para o mesmo perfil e feedbacks frágeis aos candidatos.</p><p style="margin-top:8px"><strong style="color:var(--text)">Causa raiz:</strong> as vagas não eram traduzidas em competências observáveis, e as entrevistas não buscavam evidências.</p></div>
         <div class="case-box solution"><h4>Como o projeto resolveu</h4><p>Estruturei o curso no Moodle seguindo o fluxo real do processo seletivo: definir competências, formular perguntas, avaliar e dar feedback, com atividades de prática em cada etapa.</p></div></div>
         <div class="case-scroll"><table class="case-map"><thead><tr><th>Problema</th><th>Decisão de design</th><th>Efeito esperado</th></tr></thead><tbody><tr><td>Vaga descrita de forma vaga</td><td>Atividade para mapear competências da vaga</td><td>Perfil claro e observável</td></tr><tr><td>Entrevistas informais</td><td>Prática de perguntas por evidência de comportamento</td><td>Avaliação comparável entre candidatos</td></tr><tr><td>Decisão subjetiva</td><td>Critérios e roteiro de avaliação</td><td>Seleção mais consistente</td></tr></tbody></table></div></div>
+      
       <div class="success-box"><strong>Indicador de sucesso projetado:</strong> elaborar o perfil de competências de uma vaga e perguntas de entrevista alinhadas a ele.</div>
       <div class="modal-actions"><a class="btn btn-primary" href="https://recrutamento-por-competencias.moodlecloud.com/course/view.php?id=9" target="_blank" rel="noopener">Abrir curso <i data-lucide="external-link"></i></a><button type="button" class="btn btn-secondary" onclick="closeModal('recrutamento')">Fechar</button></div>
     </div>
@@ -707,4 +714,4 @@
   });
 </script>
 </body>
-  </html>
+                                                                   </html>
